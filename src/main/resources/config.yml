@@ -1,0 +1,21 @@
+# Длина названия клана
+name-length:
+  min: 3
+  max: 16
+
+max-members: 20
+invite-expire-seconds: 60
+home-warmup-seconds: 3
+
+# Урон по участникам своего клана
+friendly-fire: false
+
+# Показывать [клан] в общем чате
+chat-prefix: true
+
+war:
+  duration-minutes: 15
+  challenge-expire-seconds: 60
+  win-rating: 25
+  lose-rating: 20
+  kill-rating: 1
