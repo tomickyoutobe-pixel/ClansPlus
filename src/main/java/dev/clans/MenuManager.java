@@ -241,7 +241,8 @@ public class MenuManager implements Listener {
             }
             case SLOT_HEX -> {
                 hexWaiting.put(p.getUniqueId(), s);
-                Bukkit.getScheduler().runTask(plugin, p::closeInventory);
+                Runnable closeTask = () -> p.closeInventory();
+                Bukkit.getScheduler().runTask(plugin, closeTask);
                 p.sendMessage(MM.deserialize("<gold>Кланы</gold> <dark_gray>»</dark_gray> <gray>Введите цвет в чат в формате <white>#RRGGBB</white> или <red>отмена</red>.</gray>"));
                 return;
             }

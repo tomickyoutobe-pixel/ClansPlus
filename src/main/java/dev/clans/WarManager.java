@@ -37,7 +37,7 @@ public class WarManager implements Listener {
 
     public WarManager(ClansPlugin plugin) {
         this.plugin = plugin;
-        plugin.getServer().getScheduler().runTaskTimer(plugin, this::tick, 20L, 20L);
+        plugin.getServer().getScheduler().runTaskTimer(plugin, () -> tick(), 20L, 20L);
     }
 
     public War getWar(String clanId) {
